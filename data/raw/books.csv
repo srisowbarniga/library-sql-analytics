@@ -1,0 +1,309 @@
+book_id,isbn,title,author_name,category,publish_year,price,copies_total
+1,9782950016740,Brave Trade Handbook,Surya Raj,History,2011,436.21,3
+2,9788773210779,Modern Life,Mohan Rao,Biography,2024,721.47,1
+3,9781319995413,Complete Discipline Basics,Vignesh Iyer,,2002,888.99,1
+4,9787895169156,Brave Physics Vol 1,  Suresh Iyer ,Science,2019,873.27,2
+5,9786451235220,Complete Control,Janani Nair,Engineering,1997,623.33,1
+6,9782457852440,Practical Cloud Vol 2,Nithya Selvam,Technology,2008,644.24,4
+7,9784382144229,Modern Empires Vol 1,Prakash Nair,History,1998,482.35,1
+8,9789814240392,Ancient Circuits Vol 1,Surya Raj,Engineering,2004,738.05,4
+9,9781207030495,Ancient Control Vol 2,Mohan Rao,Engineering,1997,192.66,2
+10,9788495500653,Brave Night,Surya Venkatesh,Fiction,2002,345.57,3
+11,9783704990229,Essential Databases Guide,Lakshmi Subramanian,Technology,2006,99999,3
+12,9783985659182,Digital Promise,Prakash Nair,Fiction,1999,817.28,3
+13,9783685290680,Brave Python,Anitha Raj,Technology,2015,400.17,3
+14,9781961035403,Silent Promise Vol 1,Revathi Menon,Fiction,2023,849.82,3
+15,9787846198988,Advanced Physics Handbook,Ravi Selvam,Science,2020,168.59,4
+16,9787188284372,Advanced Machines Vol 2,Bala Selvam,Engineering,2007,167.75,3
+17,9786395919192,Practical Cells Handbook,Surya Subramanian,Science,2006,231.3,3
+18,9783527095776,Brave Maps Vol 1,Dinesh Murugan,History,2025,423.17,3
+19,9789563651637,Hidden Habits,Priya Venkatesh,Self-Help,2004,280.52,4
+20,9782763465797,Modern Memoir Handbook,Bala Menon,Biography,2011,644.14,5
+21,9783810967485,Practical Python,Nithya Iyer,Technology,2010,688.76,4
+22,9787286459114,Essential Physics Vol 1,Prakash Nair,Science,2014,548.35,3
+23,9788494184782,Digital Stars,Swetha Subramanian,Children,2015,733.26,2
+24,9782235126704,Digital Physics,Karthik Sundaram,Science,1996,556.96,2
+25,9780854923885,Silent Cloud,Nithya Nair,Technology,2023,700.98,2
+26,9784367789959,Advanced Revolt Guide,Ashwin Rao,History,1997,593.92,4
+27,9782343829484,Digital River Vol 1,Janani Venkatesh,Fiction,2025,711.77,3
+28,9789101165267,Practical Physics Vol 1,Nithya Nair,Science,2025,275.84,1
+29,9785959391582,Essential Friends Vol 1,Vignesh Iyer,Children,2022,672.89,5
+30,9785606044438,Brave Night Handbook,Arun Venkatesh,Fiction,2008,494.8,2
+31,9788544728808,Ancient Machines Basics,Surya Raj,Engineering,2013,332.9,5
+32,9784343225855,Silent Machines Vol 1,Lakshmi Subramanian,Engineering,2018,293.29,4
+33,9784740242635,Ancient Dynasties,Prakash Nair,History,2005,407.82,3
+34,9782111571247,Digital Machines Handbook,Mohan Selvam,Engineering,2014,882.46,3
+35,9783371002967,Advanced Letters Vol 2,Harish Iyer,Fiction,2013,226.94,3
+36,9781094840601,Digital Trade Handbook,Vignesh Iyer,History,1997,572.13,2
+37,9785673925450,Ancient Garden Basics,Ashwin Menon,Fiction,2025,870.08,2
+38,9780251464022,Advanced Mindset,Dinesh Murugan,Self-Help,2016,794.71,2
+39,9781212107589,Brave Cosmos Guide,Surya Raj,Science,2017,479.37,3
+40,9785458760268,Silent Machines Basics,Ashwin Rao,Engineering,2019,590.34,3
+41,9785429489443,Modern Focus Guide,  Kavya Iyer ,Self-Help,2005,228.45,4
+42,9789854339459,Digital Machines,Suresh Iyer,Engineering,2009,643.25,4
+43,9786440212840,Advanced Promise Handbook,Lakshmi Subramanian,Fiction,2017,622.52,2
+44,9784281961927,Ancient Java Basics,Arun Rao,Technology,2010,461.62,2
+45,9781571078372,Ancient Dynasties Guide,Vignesh Iyer,History,2021,151.92,5
+46,9785355431652,Digital Focus Guide,Revathi Menon,Self-Help,2005,731.66,4
+47,9787619193180,Silent Control,Harish Iyer,Engineering,2018,832.83,2
+48,9787263036596,Essential Java Guide,Swetha Subramanian,Technology,2022,815.58,5
+49,9786997406846,Brave Night Vol 2,Revathi Menon,Fiction,2005,827.57,1
+50,9781557108629,Hidden Databases Guide,Surya Raj,Technology,2015,257.34,3
+51,9789614356428,Complete Empires Guide,Nithya Iyer,History,2022,299.41,4
+52,9783260830879,Advanced Garden Basics,Swetha Subramanian,Fiction,2021,832.96,3
+53,9782127761060,Advanced Stars Handbook,Revathi Menon,Children,2013,741.46,3
+54,9783427835219,Essential Circuits Handbook,Bala Menon,Engineering,2018,858.14,3
+55,9787266385032,Digital Night Vol 2,Lakshmi Narayanan,Fiction,2016,242.69,3
+56,9786469366647,Silent Mindset Vol 1,Sangeetha Selvam,Self-Help,1999,99999,1
+57,9780814679471,Complete Garden Vol 1,Ashwin Menon,Fiction,2021,461.16,4
+58,9784239396029,Hidden Focus Guide,Surya Raj,Self-Help,1997,861.76,2
+59,9787215072283,Brave Circuits Vol 1,Nithya Nair,Engineering,1995,260.67,3
+60,9787181375021,Essential Promise Handbook,Sangeetha Selvam,Fiction,2018,465.72,1
+61,9785426796360,Digital Revolt Basics,Manoj Narayanan,History,2008,898.94,1
+62,9783116573525,Digital Empires Vol 1,Sangeetha Selvam,History,2022,472.65,5
+63,9788483733296,Advanced Control Guide,Harish Narayanan,Engineering,2021,505.7,1
+64,9787855531367,Silent Night,Janani Venkatesh,Fiction,2025,801.07,3
+65,9785262183758,Complete Mindset Vol 1,Manoj Murugan,Self-Help,2014,783.87,5
+66,9781733085416,Brave Letters Vol 1,Mohan Selvam,Fiction,2001,172.99,4
+67,9783775001662,Digital Databases Vol 2,Swetha Subramanian,Technology,2014,646.45,4
+68,9781426460350,Complete Python Basics,Lakshmi Pillai,Technology,2019,376.06,2
+69,9781441525633,Complete Friends Handbook,Surya Subramanian,Children,1995,706.53,4
+70,9785741038689,Hidden Promise Guide,Ashwin Menon,Fiction,2002,216.1,4
+71,9783333151593,Silent Discipline Vol 1,Arun Venkatesh,Self-Help,2002,695.53,1
+72,9786761747749,Complete River Vol 2,Manoj Murugan,Fiction,2005,573.37,3
+73,9784320534080,Digital Night Guide,Harish Narayanan,Fiction,2014,798.19,5
+74,9785784863410,Silent Legacy Basics,Ravi Selvam,Biography,2017,227.63,1
+75,9787956393760,Essential Life Vol 2,Ravi Selvam,Biography,1997,623.16,3
+76,9782896106936,Ancient Garden Handbook,Anitha Raj,Fiction,2014,646.6,1
+77,9787868765643,Ancient Networks,Naveen Raj,Technology,2025,421.95,2
+78,9789127557568,Digital Python Vol 2,Nithya Nair,Technology,2007,613.52,2
+79,9787037967722,Essential Promise Vol 2,Arun Rao,Fiction,2023,874.2,2
+80,9787754116804,Brave Networks Guide,Ashwin Menon,Technology,2017,428.41,5
+81,9782914924300,Complete Night Vol 2,Lakshmi Subramanian,Fiction,2007,526.51,1
+82,9789867128617,Advanced Java Handbook,Harish Iyer,Technology,2023,486.45,1
+83,9784721266084,Ancient Promise Basics,Mohan Rao,Fiction,2013,552.04,2
+84,9780351653957,Essential Machines Guide,Ashwin Rao,Engineering,2007,530.72,4
+85,9787302615713,Silent Letters Handbook,Naveen Raj,Fiction,2021,403.91,4
+86,9780742010959,Digital Signals Vol 2,Janani Krishnan,Engineering,1996,557.27,2
+87,9783138783944,Hidden Java,Mohan Selvam,Technology,2003,843.23,1
+88,9786853063646,Silent Circuits Guide,Revathi Menon,Engineering,2018,413.66,3
+89,9789906386916,Silent Mindset,Revathi Menon,Self-Help,1999,735.98,1
+90,9789014340133,Hidden Cells Guide,Sangeetha Selvam,Science,1995,359.02,2
+91,9781772669210,Ancient Trade Basics,Prakash Menon,History,1997,279.49,3
+92,9785887967512,Hidden Circuits Basics,Swetha Subramanian,Engineering,1995,254.16,3
+93,9788560397578,Brave Memoir Guide,Surya Venkatesh,Biography,2015,205.31,1
+94,9781855715885,Digital Maps Handbook,Kavya Iyer,History,2005,378.09,2
+95,9782651355191,Ancient Databases Vol 1,Nithya Nair,Technology,2005,644.05,5
+96,9789722560856,Modern Night Vol 1,Lakshmi Subramanian,Fiction,2020,376.57,4
+97,9780442637789,Digital Java,Lakshmi Narayanan,Technology,2011,248.07,5
+98,9781410984998,Hidden River Guide,Surya Venkatesh,Fiction,2001,850.31,2
+99,9788403425025,Ancient Trade Guide,Arun Rao,History,2004,782.14,5
+100,9788773451505,Practical Garden Vol 2,Priya Krishnan,Fiction,2021,723.3,5
+101,9789373971550,Brave Circuits Vol 2,Ravi Selvam,Engineering,2020,252.78,4
+102,9788193368555,Digital Journey Basics,Priya Venkatesh,Biography,2004,517.38,4
+103,9781438865269,Hidden Letters,Janani Nair,Fiction,2018,583.86,1
+104,9786681609103,Digital Focus Basics,Lakshmi Pillai,Self-Help,2008,263.57,5
+105,9787755943945,Brave Forest,Janani Krishnan,Children,2014,559.7,4
+106,9782997764459,Advanced Cells Basics,Bala Menon,Science,1998,691.25,5
+107,9788982273424,Ancient Control Guide,Suresh Iyer,Engineering,2003,301.55,5
+108,9786526560471,Complete Signals Vol 1,Harish Iyer,Engineering,2025,728.07,5
+109,9786722076278,Silent Garden Guide,Naveen Raj,Fiction,2008,177.97,2
+110,9789998051929,Silent Garden Vol 2,Swetha Subramanian,Fiction,2023,557.48,2
+111,9788376703261,Digital Memoir Vol 2,Manoj Narayanan,Biography,2021,608.22,4
+112,9786113222793,Hidden Life Guide,Harish Iyer,,2003,692.16,3
+113,9781345873192,Advanced Circuits,Janani Nair,Engineering,2025,610.97,2
+114,9789379788765,Essential Trade,Mohan Selvam,History,2009,740.53,5
+115,9789251846748,Practical Circuits Basics,Janani Venkatesh,Engineering,2009,484.11,2
+116,9786302020475,Modern Story Guide,Dinesh Murugan,Biography,2024,195.19,4
+117,9787796493893,Complete Garden Vol 2,Suresh Iyer,Fiction,1999,662.05,3
+118,9785720026558,Essential Promise Guide,Nithya Selvam,Fiction,1999,335.63,3
+119,9784780210570,Practical Physics,Manoj Narayanan,Science,2009,705.41,2
+120,9785287356331,Advanced Life Vol 2,Janani Nair,Biography,2008,645.16,3
+121,9788964499673,Modern Climate Basics,Arun Venkatesh,Science,2004,-50,4
+122,9788378959512,Ancient Atoms Vol 2,Harish Narayanan,,2024,302.5,4
+123,9788036008562,Practical Cloud,Ravi Selvam,Technology,2004,306.67,1
+124,9789426295735,Advanced Physics,Janani Krishnan,Science,2006,419.44,5
+125,9784893452129,Digital Empires,Karthik Sundaram,History,2004,584.36,2
+126,9785259374774,Hidden Cosmos Guide,  Nithya Selvam ,Science,2000,699.58,2
+127,9780896748270,Ancient Circuits Basics,Lakshmi Narayanan,Engineering,1996,529.3,5
+128,9784050529086,Brave Growth,Naveen Raj,Self-Help,1998,754.63,1
+129,9786237094262,Essential Journey Vol 2,Harish Narayanan,Biography,2015,771.05,1
+130,9786708639989,Ancient Garden Vol 1,Priya Venkatesh,Fiction,2010,322.32,3
+131,9785093957730,Practical Letters Basics,Lakshmi Subramanian,Fiction,2013,271.84,4
+132,9787197590483,Ancient Machines Guide,Nithya Nair,Engineering,2007,726.75,3
+133,9782531537220,Complete Garden Guide,Nithya Iyer,Fiction,2017,350.98,2
+134,9781033211454,Silent Friends Handbook,Nithya Selvam,Children,2012,169.7,1
+135,9780477592561,Brave Mindset Guide,Priya Krishnan,Self-Help,2010,351.69,2
+136,9784402265113,Essential Garden Handbook,Ravi Selvam,Fiction,2021,861.62,5
+137,9784865366413,Hidden Networks Handbook,Swetha Subramanian,Technology,2025,389.35,5
+138,9788315556594,Hidden Atoms Handbook,Prakash Menon,Science,2020,681.28,3
+139,9784626770944,Practical Control,Karthik Sundaram,Engineering,2012,529.96,1
+140,9789126165669,Ancient Cloud,Surya Subramanian,Technology,1998,398.7,1
+141,9787562346619,Complete River Basics,Bala Menon,Fiction,2008,512.08,1
+142,9783753074007,Essential Letters Handbook,Ravi Selvam,Fiction,2015,166.94,1
+143,9781159241640,Essential Signals Basics,  Bala Selvam ,Engineering,2009,610.58,5
+144,9782277575311,Silent Empires,Swetha Subramanian,History,2011,653.03,3
+145,9785386872601,Silent Discipline Guide,Vignesh Iyer,Self-Help,1998,238.4,2
+146,9784131666954,Essential Cloud Guide,Surya Venkatesh,Technology,2021,255.22,4
+147,9784135644741,Modern Mindset Vol 1,Janani Nair,Self-Help,2004,574.05,1
+148,9781477511783,Advanced Climate Handbook,Revathi Menon,Science,2019,766.96,4
+149,9787628028081,Advanced Legacy Vol 1,Lakshmi Pillai,Biography,2020,758.92,5
+150,9784678855519,Hidden Design,Priya Venkatesh,Engineering,2003,369.48,5
+151,9789981827876,Practical Signals Guide,Priya Venkatesh,Engineering,2015,517.09,3
+152,9780774768445,Silent Growth Guide,Harish Narayanan,Self-Help,2018,801.68,4
+153,9783984325187,Hidden Habits Basics,Janani Venkatesh,Self-Help,1996,820.62,1
+154,9789149499838,Digital Habits Vol 1,Harish Narayanan,Self-Help,2015,807.45,3
+155,9789133626704,Practical Cells,Janani Nair,Science,2011,249.52,4
+156,9789410371381,Modern Letters Vol 1,Anitha Raj,Fiction,2015,730.1,2
+157,9786132796428,Ancient Promise Vol 1,Sangeetha Selvam,Fiction,2013,255.01,4
+158,9782626729088,Silent Databases Vol 2,Nithya Nair,Technology,2011,304.08,2
+159,9780894145599,Silent Friends,Anitha Raj,Children,2007,850.44,5
+160,9781490502993,Hidden Cloud,Mohan Rao,Technology,2019,364.87,4
+161,9781009913576,Ancient Maps Basics,Vignesh Iyer,History,2017,632.37,4
+162,9780446377177,Advanced Circuits Vol 2,Nithya Selvam,Engineering,2011,272.87,5
+163,9781728708207,Complete Signals Handbook,Dinesh Murugan,Engineering,2010,582.49,4
+164,9781786170800,Brave Journey Handbook,Arun Venkatesh,Biography,2000,422.98,1
+165,9782938516025,Silent Journey Handbook,Manoj Narayanan,Biography,1997,184.45,4
+166,9785025364547,Complete Databases Vol 1,Suresh Iyer,Technology,2019,296.57,2
+167,9782388906871,Modern Garden Vol 1,Lakshmi Subramanian,Fiction,2008,547.36,4
+168,9780284847556,Essential Letters Vol 1,Divya Menon,Fiction,2013,445.76,1
+169,9782387732027,Essential Dynasties Handbook,Arun Venkatesh,History,1998,588.53,2
+170,9781374480837,Digital Revolt Guide,Lakshmi Pillai,History,2021,602.48,3
+171,9783028198550,Practical River Handbook,Anitha Raj,Fiction,1998,226.43,1
+172,9788366528009,Advanced River Vol 2,Anitha Raj,Fiction,1997,482.57,3
+173,9783439241666,Silent Garden Vol 1,Prakash Nair,Fiction,2010,524.17,1
+174,9788568797354,Silent River,Mohan Rao,Fiction,2005,834.51,4
+175,9785082843521,Essential Physics Handbook,Lakshmi Subramanian,Science,2003,335.89,5
+176,9788738815869,Modern Tales Basics,Nithya Selvam,Children,2025,171.15,5
+177,9788895100604,Essential Discipline Vol 2,Manoj Murugan,Self-Help,2001,398.8,2
+178,9780597889393,Essential Databases Vol 1,Vignesh Iyer,Technology,2005,225.77,2
+179,9783758636837,Silent Garden,Naveen Raj,Fiction,2018,370.89,1
+180,9780699259172,Brave Control Basics,Kavya Iyer,Engineering,2015,886.78,1
+181,9782202103798,Hidden Control Vol 1,Nithya Iyer,Engineering,2006,519.81,5
+182,9786610823901,Practical Networks Basics,Dinesh Murugan,Technology,2012,431.59,1
+183,9787466403945,Brave Cloud Guide,Suresh Iyer,Technology,2003,844.18,3
+184,9783540008640,Advanced Java Vol 1,Bala Menon,Technology,1997,305.21,4
+185,9786333104285,Digital Letters Vol 1,Ashwin Menon,Fiction,1997,263.35,3
+186,9785884584840,Silent Story Vol 2,Revathi Menon,Biography,2011,827.08,5
+187,9781719981494,Brave Story Vol 2,Arun Venkatesh,Biography,2021,897.95,5
+188,9783332487654,Hidden Physics Vol 1,Arun Venkatesh,Science,2013,460.83,5
+189,9787788826541,Practical Habits Basics,Manoj Murugan,Self-Help,2014,452.23,4
+190,9782798083246,Silent Letters,Janani Nair,Fiction,1999,223.66,3
+191,9787604944530,Digital Friends Handbook,Dinesh Murugan,Children,2004,743.62,5
+192,9780188249728,Essential Cloud Basics,Sangeetha Selvam,Technology,2016,528.84,1
+193,9784945382800,Hidden Atoms Basics,Priya Venkatesh,Science,2019,187.24,2
+194,9786589641182,Advanced Cosmos Handbook,Vignesh Iyer,Science,2017,606.26,3
+195,9782468315683,Silent Revolt Guide,Nithya Nair,History,2004,635.51,3
+196,9783232696152,Practical Control Vol 1,Nithya Nair,Engineering,2007,192.58,3
+197,9784294759837,Essential Circuits,Arun Rao,Engineering,2024,664.74,3
+198,9788101287163,Complete Journey,Nithya Selvam,Biography,2002,216.97,3
+199,9785410656411,Hidden Databases Handbook,Mohan Selvam,Technology,2004,660.52,4
+200,9783989181039,Essential River Vol 2,Janani Venkatesh,Fiction,1995,385.06,4
+201,9787470664930,Advanced Cosmos Basics,Lakshmi Narayanan,Science,2025,299.56,1
+202,9786626313518,Ancient Python Vol 1,Bala Menon,Technology,2009,373.65,5
+203,9788939319942,Ancient Mindset Guide,Anitha Raj,Self-Help,2001,695.38,1
+204,9783608250966,Ancient Focus Vol 1,Sangeetha Selvam,Self-Help,2008,164.81,4
+205,9784166366261,Practical Cloud Handbook,Ashwin Menon,Technology,2011,772.99,5
+206,9784678934159,Complete Night Vol 1,Arun Rao,Fiction,2005,666.15,2
+207,9789707964920,Brave Garden Vol 2,Revathi Menon,Fiction,2022,759.88,3
+208,9781880163892,Hidden Networks,Lakshmi Narayanan,Technology,2021,699.8,3
+209,9789238767160,Practical Atoms Guide,Kavya Iyer,Science,1998,856.85,4
+210,9784676887844,Digital Discipline,Prakash Menon,,1996,815.7,1
+211,9788577298566,Hidden Physics,Lakshmi Subramanian,Science,2010,474.64,3
+212,9788609544173,Silent Signals Basics,Priya Krishnan,Engineering,1996,398.17,5
+213,9788045043970,Ancient Atoms Guide,Revathi Menon,Science,2012,452.58,5
+214,9786856438883,Practical Promise Basics,Nithya Nair,Fiction,2010,725.56,3
+215,9787238925701,Digital Circuits Vol 1,Karthik Sundaram,Engineering,1998,255.34,3
+216,9789347714985,Advanced Focus Vol 1,Prakash Menon,Self-Help,2009,729.11,5
+217,9785098459157,Essential Legacy Vol 1,Nithya Iyer,Biography,2016,246.29,5
+218,9784662332816,Hidden Discipline Guide,Mohan Rao,Self-Help,2004,814.83,5
+219,9782769179156,Ancient Python Vol 2,Nithya Selvam,Technology,2012,682.76,4
+220,9780161712286,Modern Discipline Vol 1,Suresh Iyer,Self-Help,1996,371.36,3
+221,9787875277269,Practical Maps,Surya Venkatesh,History,2025,440.67,5
+222,9786788976756,Modern Letters Vol 2,Bala Selvam,Fiction,2004,732.11,4
+223,9787102218049,Practical Cosmos Vol 2,Surya Venkatesh,Science,2014,179.96,1
+224,9787507595715,Brave Friends Guide,Nithya Selvam,Children,2002,452.56,2
+225,9782964576132,Hidden Machines Handbook,Manoj Murugan,Engineering,2002,631.7,1
+226,9788384081591,Complete Circuits Basics,Suresh Iyer,Engineering,2012,867.21,1
+227,9786268288748,Practical Focus,Arun Venkatesh,,1995,204.09,4
+228,9780120894443,Hidden Circuits Vol 1,Sangeetha Selvam,Engineering,2012,442.13,1
+229,9785709173074,Brave Circuits,Ashwin Rao,Engineering,2010,446.33,2
+230,9783759169773,Advanced Journey,Prakash Nair,Biography,2022,862.1,5
+231,9785350277298,Practical Night Vol 1,Naveen Raj,Fiction,2002,256.84,5
+232,9786507956062,Advanced Physics Vol 2,Divya Menon,Science,2010,298.06,3
+233,9782014366158,Essential Python Vol 1,Kavya Iyer,,1995,868.99,3
+234,9788178433516,Advanced Atoms Handbook,Anitha Raj,Science,2023,781.34,5
+235,9780050545955,Complete Physics,Arun Rao,Science,2015,899.05,2
+236,9787245356886,Silent Python Basics,Mohan Rao,Technology,1999,274.38,4
+237,9786974324030,Essential Promise Basics,Lakshmi Narayanan,Fiction,2007,305.08,4
+238,9783758825163,Modern Empires,Dinesh Murugan,History,2011,640.0,3
+239,9783844651106,Advanced Cloud Guide,Naveen Raj,Technology,2000,308.64,3
+240,9788744218005,Practical Focus Guide,Mohan Rao,Self-Help,1996,270.85,5
+241,9789549687892,Modern River Handbook,Arun Rao,Fiction,2022,604.89,4
+242,9781695031059,Brave Promise Handbook,Arun Venkatesh,Fiction,2014,663.28,1
+243,9780751416887,Digital Climate Basics,Mohan Selvam,Science,2008,636.92,3
+244,9789473898542,Ancient Garden Vol 2,Harish Narayanan,,2004,724.39,5
+245,9780705532841,Silent Memoir Vol 2,Divya Menon,Biography,2003,469.55,3
+246,9786932551549,Silent Story Handbook,Manoj Narayanan,Biography,2018,583.24,2
+247,9785786603688,Essential Circuits Vol 2,Nithya Nair,Engineering,2008,503.75,1
+248,9780039657598,Complete River Handbook,Prakash Menon,Fiction,1995,630.22,2
+249,9780552102019,Ancient Machines Vol 2,Nithya Selvam,Engineering,2016,734.75,4
+250,9780795755382,Brave Python Basics,Surya Raj,Technology,2024,872.29,4
+251,9784102989885,Modern Mindset Vol 2,Nithya Iyer,Self-Help,2013,670.64,4
+252,9786884237278,Advanced Friends Guide,Nithya Selvam,Children,2011,459.32,5
+253,9787351325179,Practical Garden,Bala Selvam,,2002,292.63,2
+254,9788837109408,Advanced Cosmos Vol 2,Arun Rao,Science,2006,868.49,5
+255,9784992250745,Digital Cloud Handbook,Manoj Narayanan,Technology,2022,526.86,2
+256,9783063138122,Practical Maps Guide,Ravi Selvam,,2006,868.9,2
+257,9787382115202,Silent Dynasties Guide,Surya Subramanian,History,2022,326.85,4
+258,9788149857735,Essential Cosmos Guide,Manoj Narayanan,Science,1998,575.88,2
+259,9788072358343,Advanced Letters Guide,Nithya Nair,Fiction,2001,659.69,5
+260,9783647832611,Ancient Focus Handbook,Ravi Selvam,Self-Help,2008,755.79,5
+261,9781232262483,Silent Habits Vol 1,Prakash Menon,Self-Help,2008,590.19,2
+262,9782277230940,Modern Cosmos,Mohan Selvam,Science,2019,728.2,1
+263,9780932741510,Complete Promise Vol 2,Surya Venkatesh,Fiction,2022,417.63,4
+264,9784961566556,Ancient Revolt Basics,Nithya Selvam,History,2010,382.25,5
+265,9783230883409,Practical Atoms Handbook,Arun Rao,Science,2004,860.22,1
+266,9782034531733,Silent Friends Basics,Surya Subramanian,Children,2015,347.24,2
+267,9786521011447,Brave Memoir Handbook,Surya Venkatesh,Biography,1995,519.0,2
+268,9789214000247,Ancient Night Vol 2,Lakshmi Narayanan,Fiction,2009,523.8,1
+269,9782351823097,Practical Python Vol 1,Prakash Menon,Technology,2002,438.6,1
+270,9786239917751,Digital Physics Basics,Vignesh Iyer,Science,2001,510.92,3
+271,9786312170074,Advanced Night Vol 2,Lakshmi Narayanan,Fiction,2019,597.16,1
+272,9786397031514,Essential Atoms Vol 1,Prakash Nair,Science,2020,387.55,3
+273,9783720755455,Advanced Empires,Surya Raj,History,2003,392.76,5
+274,9781223063108,Essential Life Basics,Lakshmi Subramanian,Biography,2005,732.01,1
+275,9781243060910,Ancient Control Basics,Bala Selvam,Engineering,1998,230.29,1
+276,9786502709698,Silent Growth Basics,Janani Venkatesh,Self-Help,2006,501.04,5
+277,9785780251231,Modern Stars Handbook,Priya Venkatesh,Children,2015,642.66,2
+278,9781634681143,Ancient Legacy,Nithya Nair,Biography,2009,268.63,3
+279,9784683253573,Ancient Databases Handbook,Manoj Narayanan,,1995,489.3,1
+280,9781809237989,Brave Java Basics,Priya Venkatesh,Technology,2024,533.45,5
+281,9783135280397,Practical Night Guide,  Arun Rao ,Fiction,2000,692.69,4
+282,9786083793849,Brave Circuits Basics,Janani Nair,Engineering,2018,240.41,5
+283,9785353616997,Silent Night Handbook,Harish Narayanan,Fiction,2002,581.44,4
+284,9783475234674,Silent Python Vol 2,Manoj Narayanan,Technology,2015,298.58,5
+285,9785224651431,Ancient Climate,Ashwin Rao,Science,2019,408.39,3
+286,9780813781099,Brave River Guide,  Bala Menon ,Fiction,1995,801.56,3
+287,9784372575696,Practical Machines Guide,Nithya Iyer,Engineering,2013,651.2,5
+288,9782760603286,Complete River Vol 1,Ashwin Rao,Fiction,2004,798.21,4
+289,9780385154902,Silent Climate,Ravi Selvam,Science,2010,547.06,4
+290,9786339920239,Essential Adventures Handbook,Prakash Nair,Children,2025,892.77,3
+291,9786039662219,Essential Cells Guide,Ravi Selvam,Science,2009,832.3,5
+292,9785883751991,Advanced River Basics,Kavya Iyer,Fiction,2005,849.77,1
+293,9783877844498,Ancient Life Vol 2,Priya Krishnan,Biography,1999,849.94,2
+294,9787625226364,Essential River Vol 1,Nithya Nair,Fiction,2010,526.74,3
+295,9781107024797,Silent Atoms Guide,Prakash Menon,Science,2022,199.6,5
+296,9784768739556,Hidden Trade Vol 2,Revathi Menon,History,2011,678.08,1
+297,9785375560233,Digital Empires Vol 2,Surya Raj,History,2000,770.72,4
+298,9785184717961,Brave Java,Prakash Menon,Technology,1995,460.17,2
+299,9780367170760,Brave Dynasties Guide,Mohan Rao,History,2014,680.46,2
+300,9787956181743,Ancient Networks Vol 1,Prakash Menon,Technology,2004,726.47,2
+301,9785426796360,Digital Revolt Basics,Manoj Narayanan,History,2008,898.94,1
+302,9781426460350,Complete Python Basics,Lakshmi Pillai,Technology,2019,376.06,2
+303,9786681609103,Digital Focus Basics,Lakshmi Pillai,Self-Help,2008,263.57,5
+304,9788773210779,Modern Life,Mohan Rao,Biography,2024,721.47,1
+305,9786708639989,Ancient Garden Vol 1,Priya Venkatesh,Fiction,2010,322.32,3
+306,9784382144229,Modern Empires Vol 1,Prakash Nair,History,1998,482.35,1
+307,9780050545955,Complete Physics,Arun Rao,Science,2015,899.05,2
+308,9784992250745,Digital Cloud Handbook,Manoj Narayanan,Technology,2022,526.86,2

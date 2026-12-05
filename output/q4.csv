@@ -1,0 +1,4 @@
+membership_type,returned_loans,late_returns,late_pct,total_fines
+Public,875,219,25.0,4964.0
+Student,4363,1088,24.9,22862.0
+Faculty,641,147,22.9,3300.0

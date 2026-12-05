@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+idx_test.db
+crud_test.db

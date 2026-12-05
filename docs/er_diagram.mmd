@@ -1,0 +1,30 @@
+erDiagram
+    CATEGORIES ||--o{ BOOKS : classifies
+    AUTHORS    ||--o{ BOOKS : writes
+    BOOKS      ||--o{ LOANS : "is borrowed in"
+    MEMBERS    ||--o{ LOANS : makes
+    CATEGORIES { int category_id PK
+                 text name UK }
+    AUTHORS    { int author_id PK
+                 text name UK }
+    BOOKS      { int book_id PK
+                 text isbn UK
+                 text title
+                 int author_id FK
+                 int category_id FK
+                 int publish_year
+                 real price
+                 int copies_total }
+    MEMBERS    { int member_id PK
+                 text name
+                 text email UK
+                 text city
+                 text join_date
+                 text membership_type }
+    LOANS      { int loan_id PK
+                 int book_id FK
+                 int member_id FK
+                 text issue_date
+                 text due_date
+                 text return_date
+                 real fine_amount }
